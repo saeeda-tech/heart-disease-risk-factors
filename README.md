@@ -4,7 +4,7 @@ Which cheap, easy-to-collect patient information could help a clinic decide who 
 
 Many clinics can't run an exercise stress test or a cholesterol lab test. In this project I looked at how much the cheap information (age, sex, symptoms, blood pressure and a glucose test) tells us about heart disease, and how it compares with stress test results.
 
-Notebook: [heart_disease_risk_factors.ipynb](heart_disease_risk_factors.ipynb)
+Notebook: [heart_disease_risk_factors_.ipynb](heart_disease_risk_factors_.ipynb)
 
 ## Data
 
